@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="html">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="دليل الطلاب الوافدين لكلية العلوم جامعة حلوان - برامج البكالوريوس والدراسات العليا">
+  <meta name="theme-color" content="#1a365d">
+  <title>كلية العلوم – جامعة حلوان | دعم الطلاب الوافدين</title>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <style>
+    :root {
+      --primary-color: #003087;
+      --secondary-color: #FFC107;
+      --light-bg: #F5F6F5;
+      --dark-bg: #1E2A44;
+    }
+
+    body {
+      font-family: 'Tajawal', sans-serif;
+      background-color: var(--light-bg);
+    }
+
+    .lang-en {
+      font-family: 'Roboto', sans-serif;
+      direction: ltr;
+    }
+
+    .navbar {
+      background: linear-gradient(135deg, var(--primary-color), #003087);
+    }
+
+    .btn-primary {
+      background: var(--secondary-color);
+      color: var(--primary-color);
+    }
+
+    .card {
+      background: white;
+      border-radius: 1rem;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      transition: all 0.3s ease;
+    }
+
+    .section-title {
+      position: relative;
+      display: inline-block;
+      margin-bottom: 3rem;
+    }
+
+    .section-title::after {
+      content: '';
+      position: absolute;
+      width: 50%;
+      height: 4px;
+      bottom: -10px;
+      right: 0;
+      background: var(--secondary-color);
+    }
+
+    [data-lang="en"] { display: none; }
+    .lang-en [data-lang="ar"] { display: none; }
+    .lang-en [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <nav class="navbar fixed top-0 w-full z-50 py-4">
+    <div class="max-w-6xl mx-auto px-4 flex justify-between items-center">
+      <div class="navbar-brand flex items-center space-x-3 space-x-reverse">
+        <img src="https://i.postimg.cc/brNnYVR6/logo-science.png" alt="شعار جامعة حلوان" class="h-12 rounded-full">
+        <a href="#home" class="text-xl md:text-2xl font-bold text-white" data-lang="ar">كلية العلوم – جامعة حلوان</a>
+        <a href="#home" class="text-xl md:text-2xl font-bold text-white" data-lang="en">Faculty of Science – Helwan University</a>
+      </div>
+      <div class="nav-links hidden lg:flex items-center space-x-6 space-x-reverse">
+        <a href="#home" class="nav-link text-white hover:text-yellow-300" data-lang="ar">الرئيسية</a>
+        <a href="#home" class="nav-link text-white hover:text-yellow-300" data-lang="en">Home</a>
+        <a href="#about" class="nav-link text-white hover:text-yellow-300" data-lang="ar">عن الكلية</a>
+        <a href="#about" class="nav-link text-white hover:text-yellow-300" data-lang="en">About</a>
+        <a href="#support-office" class="nav-link text-white hover:text-yellow-300" data-lang="ar">دعم الوافدين</a>
+        <a href="#support-office" class="nav-link text-white hover:text-yellow-300" data-lang="en">Student Support</a>
+        <a href="#departments" class="nav-link text-white hover:text-yellow-300" data-lang="ar">الأقسام</a>
+        <a href="#departments" class="nav-link text-white hover:text-yellow-300" data-lang="en">Departments</a>
+        <a href="#programs" class="nav-link text-white hover:text-yellow-300" data-lang="ar">البرامج</a>
+        <a href="#programs" class="nav-link text-white hover:text-yellow-300" data-lang="en">Programs</a>
+        <a href="#contact" class="nav-link text-white hover:text-yellow-300" data-lang="ar">تواصل</a>
+        <a href="#contact" class="nav-link text-white hover:text-yellow-300" data-lang="en">Contact</a>
+        
+        <button id="lang-toggle" class="bg-white text-primary px-3 py-1 rounded-full text-sm font-medium hover:bg-gray-100 transition">
+          <span data-lang="ar">English</span>
+          <span data-lang="en">العربية</span>
+        </button>
+      </div>
+      
+      <button class="mobile-menu-btn lg:hidden text-white text-2xl">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero relative bg-gradient-to-r from-blue-900 to-blue-700 min-h-screen flex items-center justify-center">
+    <div class="hero-content text-center text-white px-4 max-w-4xl mx-auto" data-aos="fade-up">
+      <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight" data-lang="ar">مرحبًا بكم في كلية العلوم بجامعة حلوان</h1>
+      <h1 class="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight" data-lang="en">Welcome to Faculty of Science, Helwan University</h1>
+      <p class="text-lg md:text-xl mb-8 max-w-2xl mx-auto" data-lang="ar">مركز التميز في التعليم والبحث العلمي لخلق جيل من العلماء المبدعين</p>
+      <p class="text-lg md:text-xl mb-8 max-w-2xl mx-auto" data-lang="en">Center of excellence in education and scientific research to create a generation of innovative scientists</p>
+      <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4 space-x-reverse">
+        <a href="#about" class="btn-primary inline-block px-6 py-3 rounded-full font-bold" data-lang="ar">استكشف الكلية</a>
+        <a href="#about" class="btn-primary inline-block px-6 py-3 rounded-full font-bold" data-lang="en">Explore Faculty</a>
+        <a href="#programs" class="bg-transparent border-2 border-white text-white px-6 py-3 rounded-full font-bold hover:bg-white hover:text-blue-900 transition" data-lang="ar">البرامج الأكاديمية</a>
+        <a href="#programs" class="bg-transparent border-2 border-white text-white px-6 py-3 rounded-full font-bold hover:bg-white hover:text-blue-900 transition" data-lang="en">Academic Programs</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <h2 class="section-title text-3xl font-bold text-center text-primary" data-lang="ar">عن كلية العلوم</h2>
+      <h2 class="section-title text-3xl font-bold text-center text-primary" data-lang="en">About Faculty of Science</h2>
+      
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center mt-12">
+        <div class="order-1 lg:order-2" data-aos="fade-left">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1471&q=80" 
+               alt="كلية العلوم" 
+               class="w-full h-auto rounded-xl shadow-lg">
+        </div>
+        
+        <div class="order-2 lg:order-1" data-aos="fade-right">
+          <div class="bg-white p-6 rounded-xl shadow-md">
+            <h3 class="text-xl font-bold text-primary mb-4" data-lang="ar">تاريخنا</h3>
+            <h3 class="text-xl font-bold text-primary mb-4" data-lang="en">Our History</h3>
+            <p class="text-gray-700 mb-6" data-lang="ar">
+              تأسست كلية العلوم بجامعة حلوان بقرار جمهوري عام 1980، لتكون منارة علمية متخصصة في المجالات الأساسية للعلوم الطبيعية. بدأت الدراسة بالكلية عام 1983، في الأقسام "الرياضيات" و "الفيزياء" و "الكيمياء". في عام 1996، توسعت الكلية لتشمل أقسامًا إضافية بهدف تلبية الاحتياجات المترايدة للبحث والتعليم، وهي "النبات والميكروبيولوجي" و "علم الحيوان والحشرات" و "الجيولوجيا".
+            </p>
+            <p class="text-gray-700 mb-6" data-lang="en">
+              The Faculty of Science at Helwan University was established by a presidential decree in 1980, becoming a distinguished scientific beacon specializing in the fundamental fields of natural sciences. Academic studies commenced at the faculty in 1983 with the departments of Mathematics, Physics, and Chemistry. In 1996, the faculty expanded to include additional departments to meet the growing demands of research and education, namely Botany and Microbiology, Zoology and Entomology, and Geology.
+            </p>
+            
+            <h3 class="text-xl font-bold text-primary mb-4" data-lang="ar">رؤيتنا</h3>
+            <h3 class="text-xl font-bold text-primary mb-4" data-lang="en">Our Vision</h3>
+            <p class="text-gray-700 mb-6" data-lang="ar">
+              تطمح كلية العلوم جامعة حلوان إلى الريادة في تقديم خدمات تعليمية وبحثية متعيزة ومتطورة في مجالات العلوم الأساسية البحثة والتطبيقية وإنتاج واستثمار المعرفة.
+            </p>
+            <p class="text-gray-700 mb-6" data-lang="en">
+              The Faculty of Science at Helwan University aspires to lead in providing outstanding and advanced educational and research services in the fields of pure and applied basic sciences, aiming to generate and utilize knowledge effectively.
+            </p>
+
+            <h3 class="text-xl font-bold text-primary mb-4" data-lang="ar">رسالتنا</h3>
+            <h3 class="text-xl font-bold text-primary mb-4" data-lang="en">Our Mission</h3>
+            <p class="text-gray-700" data-lang="ar">
+              كلية العلوم جامعة حلوان مؤسسة تعليمية حكومية، تعمل على إعداد خريج متميز قادر على المنافسة في سوق العمل، وكذلك إنتاج واستثمار بحوث علمية مبتكرة في مجالات العلوم الأساسية البحثة والتطبيقية من خلال برامج أكاديمية متخصصة ومتطورة ذات منظومة ذكية في مجال التعليم والتعلم والبحث العلمي، تساهم بشكل فاعل في خدمة المجتمع وتنمية البيئة محلياً وإقليمياً.
+            </p>
+            <p class="text-gray-700" data-lang="en">
+              The Faculty of Science at Helwan University is a governmental educational institution dedicated to preparing distinguished graduates capable of competing in the job market. It also aims to produce and utilize innovative scientific research in pure and applied basic sciences through specialized and advanced academic programs supported by intelligent systems in education, learning, and research. The faculty actively contributes to community service and environmental development at both local and regional levels.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Support Office Section -->
+  <section id="support-office" class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="section-title text-3xl font-bold text-center text-primary" data-lang="ar">مكتب دعم الطلاب الوافدين</h2>
+      <h2 class="section-title text-3xl font-bold text-center text-primary" data-lang="en">International Student Support Office</h2>
+      
+      <div class="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div data-aos="fade-right">
+          <div class="bg-gray-50 p-6 rounded-xl shadow-md h-full">
+            <h3 class="text-xl font-bold text-primary mb-4" data-lang="ar">رؤية المكتب</h3>
+            <h3 class="text-xl font-bold text-primary mb-4" data-lang="en">Office Vision</h3>
+            <p class="text-gray-700 mb-6" data-lang="ar">
+              المساهمة في تقديم أفضل خدمة تعليمية وبحثية ممكنة للطلاب الوافدين، مع تعزيز استعداد الكلية لاستقبال أكبر عدد ممكن منهم، وذلك استناداً إلى إيمانها الراسخ بقدرة جامعة حلوان على تقديم خدمات تعليمية متميزة وعالية الجودة.
+            </p>
+            <p class="text-gray-700 mb-6" data-lang="en">
+              The vision of the Student Support Office for International Students at Helwan University's Faculty of Science is to provide outstanding educational and research services, supporting the college's readiness to welcome a growing number of international students.
+            </p>
+            
+            <h3 class="text-xl font-bold text-primary mb-4" data-lang="ar">رسالة المكتب</h3>
+            <h3 class="text-xl font-bold text-primary mb-4" data-lang="en">Office Mission</h3>
+            <p class="text-gray-700" data-lang="ar">
+              إعداد الطلاب الوافدين بشكل متكامل ومهني، لتأهيلهم علمياً في مجالات العلوم المختلفة وفق معايير الجودة اللغوية والاجتماعية والإنسانية.
+            </p>
+            <p class="text-gray-700" data-lang="en">
+              Comprehensive and professional preparation of international students to equip them academically in various scientific fields according to linguistic, social, and human quality standards.
+            </p>
+          </div>
+        </div>
+        
+        <div data-aos="fade-left">
+          <div class="bg-blue-50 p-6 rounded-xl border border-blue-200 h-full">
+            <h3 class="text-xl font-bold text-primary mb-6" data-lang="ar">أهداف المكتب</h3>
+            <h3 class="text-xl font-bold text-primary mb-6" data-lang="en">Office Goals</h3>
+            
+            <ul class="space-y-4">
+              <li class="flex items-start">
+                <i class="fas fa-check-circle text-yellow-500 mt-1 mr-3"></i>
+                <span data-lang="ar">تعزيز التواصل الفعال مع الطالب الوافدين من خلال توفير منصات للتفاعل وتبادل الأفكار</span>
+                <span data-lang="en">Enhancing effective communication with international students by providing platforms for interaction and idea exchange</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-check-circle text-yellow-500 mt-1 mr-3"></i>
+                <span data-lang="ar">تحسين تجربة الطالب الوافدين من خلال تقديم برامج توجيه مخصصة ودعم أكاديمي واجتماعي</span>
+                <span data-lang="en">Improving the experience of international students through tailored orientation programs and academic and social support</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-check-circle text-yellow-500 mt-1 mr-3"></i>
+                <span data-lang="ar">توجيه الطالب الوافدين لمساعدتهم على التكيف مع النظام الأكاديمي والحياة الجامعية</span>
+                <span data-lang="en">Guiding international students to help them adapt to the academic system and university life</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-check-circle text-yellow-500 mt-1 mr-3"></i>
+                <span data-lang="ar">تعزيز التفاهم والاحترام المتبادل بين الطالب الوافدين والطالب المحليين</span>
+                <span data-lang="en">Promoting mutual understanding and respect between international and local students</span>
+              </li>
+              <li class="flex items-start">
+                <i class="fas fa-check-circle text-yellow-500 mt-1 mr-3"></i>
+                <span data-lang="ar">دعم الطالب الوافدين لتحقيق التفوق الأكاديمي بأقصى الإمكانيات الممكنة</span>
+                <span data-lang="en">Supporting international students in achieving academic excellence to their fullest potential</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Staff Section -->
+      <div class="mt-16">
+        <h3 class="text-2xl font-bold text-primary text-center mb-8" data-lang="ar">فريق العمل</h3>
+        <h3 class="text-2xl font-bold text-primary text-center mb-8" data-lang="en">Our Team</h3>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="card text-center p-6" data-aos="zoom-in">
+            <div class="w-20 h-20 bg-primary rounded-full mx-auto mb-4 flex items-center justify-center text-white text-xl font-bold">
+              م.ح
+            </div>
+            <h4 class="font-bold text-primary" data-lang="ar">أ.د/ مجدى الحجري</h4>
+            <h4 class="font-bold text-primary" data-lang="en">Prof. Magdy El-Hagary</h4>
+            <p class="text-gray-600 text-sm" data-lang="ar">عميد الكلية – رئيس مجلس الإدارة</p>
+            <p class="text-gray-600 text-sm" data-lang="en">Dean of the Faculty - Chairman of the Board</p>
+          </div>
+          
+          <div class="card text-center p-6" data-aos="zoom-in" data-aos-delay="100">
+            <div class="w-20 h-20 bg-primary rounded-full mx-auto mb-4 flex items-center justify-center text-white text-xl font-bold">
+              ع.ق
+            </div>
+            <h4 class="font-bold text-primary" data-lang="ar">أ.د/ عادل قطب</h4>
+            <h4 class="font-bold text-primary" data-lang="en">Prof. Adel Qotb</h4>
+            <p class="text-gray-600 text-sm" data-lang="ar">منسق أكاديمي للدارسين الوافدين</p>
+            <p class="text-gray-600 text-sm" data-lang="en">Academic Coordinator for International Students</p>
+          </div>
+          
+          <div class="card text-center p-6" data-aos="zoom-in" data-aos-delay="200">
+            <div class="w-20 h-20 bg-primary rounded-full mx-auto mb-4 flex items-center justify-center text-white text-xl font-bold">
+              س.ش
+            </div>
+            <h4 class="font-bold text-primary" data-lang="ar">د/ سلمى شطا</h4>
+            <h4 class="font-bold text-primary" data-lang="en">Dr. Salma Shata</h4>
+            <p class="text-gray-600 text-sm" data-lang="ar">مدير مكتب دعم الطالب الوافدين</p>
+            <p class="text-gray-600 text-sm" data-lang="en">Director of International Student Support Office</p>
+          </div>
+          
+          <div class="card text-center p-6" data-aos="zoom-in" data-aos-delay="300">
+            <div class="w-20 h-20 bg-primary rounded-full mx-auto mb-4 flex items-center justify-center text-white text-xl font-bold">
+              ف.د
+            </div>
+            <h4 class="font-bold text-primary" data-lang="ar">فريق الدعم</h4>
+            <h4 class="font-bold text-primary" data-lang="en">Support Team</h4>
+            <p class="text-gray-600 text-sm" data-lang="ar">فريق الإرشاد الأكاديمي والإداري</p>
+            <p class="text-gray-600 text-sm" data-lang="en">Academic and Administrative Guidance Team</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Departments Section -->
+  <section id="departments" class="py-20 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <h2 class="section-title text-3xl font-bold text-center text-primary" data-lang="ar">الأقسام العلمية</h2>
+      <h2 class="section-title text-3xl font-bold text-center text-primary" data-lang="en">Academic Departments</h2>
+      
+      <p class="text-center text-gray-600 max-w-2xl mx-auto mb-12" data-lang="ar">
+        تضم كلية العلوم ستة أقسام علمية رئيسية تقدم برامج دراسية وبحثية متكاملة
+      </p>
+      <p class="text-center text-gray-600 max-w-2xl mx-auto mb-12" data-lang="en">
+        The Faculty of Science includes six main scientific departments offering integrated study and research programs
+      </p>
+      
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Departments Cards -->
+        <div class="card" data-aos="zoom-in">
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-primary mb-2" data-lang="ar">قسم الرياضيات</h3>
+            <h3 class="text-xl font-bold text-primary mb-2" data-lang="en">Mathematics Department</h3>
+            <p class="text-gray-600 mb-4" data-lang="ar">برامج في الرياضيات البحتة والتطبيقية والإحصاء وعلوم الحاسب</p>
+            <p class="text-gray-600 mb-4" data-lang="en">Programs in pure and applied mathematics, statistics and computer science</p>
+          </div>
+        </div>
+        
+        <div class="card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-primary mb-2" data-lang="ar">قسم الفيزياء</h3>
+            <h3 class="text-xl font-bold text-primary mb-2" data-lang="en">Physics Department</h3>
+            <p class="text-gray-600 mb-4" data-lang="ar">الفيزياء النووية، البصريات، الفيزياء الطبية والفيزياء الجيولوجية</p>
+            <p class="text-gray-600 mb-4" data-lang="en">Nuclear physics, optics, medical physics and geophysics</p>
+          </div>
+        </div>
+        
+        <div class="card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-primary mb-2" data-lang="ar">قسم الكيمياء</h3>
+            <h3 class="text-xl font-bold text-primary mb-2" data-lang="en">Chemistry Department</h3>
+            <p class="text-gray-600 mb-4" data-lang="ar">الكيمياء العضوية، التحليلية، الفيزيائية والتكنولوجيا الحيوية</p>
+            <p class="text-gray-600 mb-4" data-lang="en">Organic, analytical, physical chemistry and biotechnology</p>
+          </div>
+        </div>
+        
+        <div class="card" data-aos="zoom-in">
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-primary mb-2" data-lang="ar">قسم النبات والميكروبيولوجي</h3>
+            <h3 class="text-xl font-bold text-primary mb-2" data-lang="en">Botany & Microbiology Department</h3>
+            <p class="text-gray-600 mb-4" data-lang="ar">الميكروبيولوجي، الفسيولوجيا النباتية، الوراثة والتكنولوجيا الحيوية</p>
+            <p class="text-gray-600 mb-4" data-lang="en">Microbiology, plant physiology, genetics and biotechnology</p>
+          </div>
+        </div>
+        
+        <div class="card" data-aos="zoom-in" data-aos-delay="100">
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-primary mb-2" data-lang="ar">قسم الحيوان والحشرات</h3>
+            <h3 class="text-xl font-bold text-primary mb-2" data-lang="en">Zoology & Entomology Department</h3>
+            <p class="text-gray-600 mb-4" data-lang="ar">علم الحيوان، الحشرات، المناعة والتكنولوجيا الحيوية</p>
+            <p class="text-gray-600 mb-4" data-lang="en">Zoology, entomology, immunology and biotechnology</p>
+          </div>
+        </div>
+        
+        <div class="card" data-aos="zoom-in" data-aos-delay="200">
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-primary mb-2" data-lang="ar">قسم الجيولوجيا</h3>
+            <h3 class="text-xl font-bold text-primary mb-2" data-lang="en">Geology Department</h3>
+            <p class="text-gray-600 mb-4" data-lang="ar">جيولوجيا البترول، الجيوكيمياء، الجيولوجيا التطبيقية والتعدين</p>
+            <p class="text-gray-600 mb-4" data-lang="en">Petroleum geology, geochemistry, applied geology and mining</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Programs Section -->
+  <section id="programs" class="py-20 bg-white">
+    <div class="container mx-auto px-4">
+      <h2 class="section-title text-3xl font-bold text-center text-primary" data-lang="ar">البرامج الأكاديمية</h2>
+      <h2 class="section-title text-3xl font-bold text-center text-primary" data-lang="en">Academic Programs</h2>
+      
+      <div class="mt-12">
+        <h3 class="text-2xl font-bold text-primary mb-6 text-center" data-lang="ar">برامج البكالوريوس</h3>
+        <h3 class="text-2xl font-bold text-primary mb-6 text-center" data-lang="en">Undergraduate Programs</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+          <div class="card p-6 text-center">
+            <h4 class="font-bold text-primary mb-2" data-lang="ar">بكالوريوس العلوم في الرياضيات</h4>
+            <h4 class="font-bold text-primary mb-2" data-lang="en">Bachelor of Science in Mathematics</h4>
+          </div>
+          <div class="card p-6 text-center">
+            <h4 class="font-bold text-primary mb-2" data-lang="ar">بكالوريوس العلوم في الفيزياء</h4>
+            <h4 class="font-bold text-primary mb-2" data-lang="en">Bachelor of Science in Physics</h4>
+          </div>
+          <div class="card p-6 text-center">
+            <h4 class="font-bold text-primary mb-2" data-lang="ar">بكالوريوس العلوم في الكيمياء</h4>
+            <h4 class="font-bold text-primary mb-2" data-lang="en">Bachelor of Science in Chemistry</h4>
+          </div>
+          <div class="card p-6 text-center">
+            <h4 class="font-bold text-primary mb-2" data-lang="ar">بكالوريوس العلوم في النبات والميكروبيولوجي</h4>
+            <h4 class="font-bold text-primary mb-2" data-lang="en">Bachelor of Science in Botany & Microbiology</h4>
+          </div>
+          <div class="card p-6 text-center">
+            <h4 class="font-bold text-primary mb-2" data-lang="ar">بكالوريوس العلوم في الحيوان والحشرات</h4>
+            <h4 class="font-bold text-primary mb-2" data-lang="en">Bachelor of Science in Zoology & Entomology</h4>
+          </div>
+          <div class="card p-6 text-center">
+            <h4 class="font-bold text-primary mb-2" data-lang="ar">بكالوريوس العلوم في الجيولوجيا</h4>
+            <h4 class="font-bold text-primary mb-2" data-lang="en">Bachelor of Science in Geology</h4>
+          </div>
+        </div>
+
+        <h3 class="text-2xl font-bold text-primary mb-6 text-center" data-lang="ar">برامج الدراسات العليا</h3>
+        <h3 class="text-2xl font-bold text-primary mb-6 text-center" data-lang="en">Postgraduate Programs</h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <div class="card p-6">
+            <h4 class="text-xl font-bold text-primary mb-4" data-lang="ar">برامج الماجستير والدكتوراه</h4>
+            <h4 class="text-xl font-bold text-primary mb-4" data-lang="en">Master's and PhD Programs</h4>
+            <ul class="space-y-2 text-gray-700">
+              <li data-lang="ar">• الرياضيات البحتة والتطبيقية</li>
+              <li data-lang="en">• Pure and Applied Mathematics</li>
+              <li data-lang="ar">• فيزياء الجوامد والالكترونيات</li>
+              <li data-lang="en">• Solid State Physics and Electronics</li>
+              <li data-lang="ar">• الكيمياء غير العضوية والتحليلية</li>
+              <li data-lang="en">• Inorganic and Analytical Chemistry</li>
+              <li data-lang="ar">• الميكروبيولوجي والوراثة</li>
+              <li data-lang="en">• Microbiology and Genetics</li>
+              <li data-lang="ar">• علم الحيوان والحشرات</li>
+              <li data-lang="en">• Zoology and Entomology</li>
+              <li data-lang="ar">• الجيولوجيا التطبيقية</li>
+              <li data-lang="en">• Applied Geology</li>
+            </ul>
+          </div>
+          
+          <div class="card p-6">
+            <h4 class="text-xl font-bold text-primary mb-4" data-lang="ar">برامج الدبلوم</h4>
+            <h4 class="text-xl font-bold text-primary mb-4" data-lang="en">Diploma Programs</h4>
+            <ul class="space-y-2 text-gray-700">
+              <li data-lang="ar">• دبلوم الكيمياء التحليلية والتطبيقية</li>
+              <li data-lang="en">• Diploma in Analytical & Applied Chemistry</li>
+              <li data-lang="ar">• دبلوم الميكروبيولوجيا التطبيقية</li>
+              <li data-lang="en">• Diploma in Applied Microbiology</li>
+              <li data-lang="ar">• دبلوم الجيولوجيا التطبيقية</li>
+              <li data-lang="en">• Diploma in Applied Geology</li>
+              <li data-lang="ar">• دبلوم الجيوفيزياء التطبيقية</li>
+              <li data-lang="en">• Diploma in Applied Geophysics</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="mt-12">
+          <h3 class="text-2xl font-bold text-primary mb-6 text-center" data-lang="ar">البرامج الخاصة</h3>
+          <h3 class="text-2xl font-bold text-primary mb-6 text-center" data-lang="en">Special Programs</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="card p-6">
+              <h4 class="text-xl font-bold text-primary mb-3" data-lang="ar">برنامج التكنولوجيا الحيوية الجزيئية</h4>
+              <h4 class="text-xl font-bold text-primary mb-3" data-lang="en">Molecular Biotechnology Program</h4>
+              <p class="text-gray-700" data-lang="ar">برنامج نوعي يطبق المعرفة المتعلقة بالأنظمة الحيوية لاستخدامها في مجالات متعددة مثل الصناعة والزراعة والطب والصيدلة.</p>
+              <p class="text-gray-700" data-lang="en">A quality program that applies knowledge related to biological systems for use in various fields such as industry, agriculture, medicine and pharmacy.</p>
+            </div>
+            
+            <div class="card p-6">
+              <h4 class="text-xl font-bold text-primary mb-3" data-lang="ar">برنامج الوراثة والمناعة التطبيقية</h4>
+              <h4 class="text-xl font-bold text-primary mb-3" data-lang="en">Genetics & Applied Immunology Program</h4>
+              <p class="text-gray-700" data-lang="ar">يتضمن مجالات العمل في التحاليل الطبية، هيئات الأمصال واللقاحات، الطب الشرعي، والأدلة الجنائية.</p>
+              <p class="text-gray-700" data-lang="en">Includes work fields in medical analyses, serum and vaccine authorities, forensic medicine, and criminal evidence.</p>
+            </div>
+            
+            <div class="card p-6">
+              <h4 class="text-xl font-bold text-primary mb-3" data-lang="ar">برنامج علوم البترول والمعادن</h4>
+              <h4 class="text-xl font-bold text-primary mb-3" data-lang="en">Petroleum & Minerals Sciences Program</h4>
+              <p class="text-gray-700" data-lang="ar">يهدف إلى تأهيل خريجين متخصصين في مجالات البترول والتعدين قادرين على المنافسة في مجالات الكشف والتنقيب.</p>
+              <p class="text-gray-700" data-lang="en">Aims to qualify specialized graduates in petroleum and mining fields capable of competing in exploration and prospecting fields.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <h2 class="section-title text-3xl font-bold text-center text-primary" data-lang="ar">تواصل معنا</h2>
+      <h2 class="section-title text-3xl font-bold text-center text-primary" data-lang="en">Contact Us</h2>
+      
+      <div class="mt-12 grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div data-aos="fade-right">
+          <div class="bg-white p-8 rounded-xl shadow-md h-full">
+            <h3 class="text-xl font-bold text-primary mb-6" data-lang="ar">معلومات التواصل</h3>
+            <h3 class="text-xl font-bold text-primary mb-6" data-lang="en">Contact Information</h3>
+            
+            <div class="space-y-6">
+              <div class="flex items-start">
+                <div class="bg-primary bg-opacity-10 w-10 h-10 rounded-full flex items-center justify-center mr-4 mt-1">
+                  <i class="fas fa-map-marker-alt text-primary"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-gray-800" data-lang="ar">العنوان</h4>
+                  <h4 class="font-bold text-gray-800" data-lang="en">Address</h4>
+                  <p class="text-gray-600" data-lang="ar">كلية العلوم، جامعة حلوان، المساكن الاقتصادية، حلوان، القاهرة</p>
+                  <p class="text-gray-600" data-lang="en">Faculty of Science, Helwan University, Economic Housing, Helwan, Cairo</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start">
+                <div class="bg-primary bg-opacity-10 w-10 h-10 rounded-full flex items-center justify-center mr-4 mt-1">
+                  <i class="fas fa-phone-alt text-primary"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-gray-800" data-lang="ar">الهاتف</h4>
+                  <h4 class="font-bold text-gray-800" data-lang="en">Phone</h4>
+                  <p class="text-gray-600">٠٢ ٢٨١٦٢٠٠٠</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start">
+                <div class="bg-primary bg-opacity-10 w-10 h-10 rounded-full flex items-center justify-center mr-4 mt-1">
+                  <i class="fas fa-envelope text-primary"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-gray-800" data-lang="ar">البريد الإلكتروني</h4>
+                  <h4 class="font-bold text-gray-800" data-lang="en">Email</h4>
+                  <p class="text-gray-600">science@helwan.edu.eg</p>
+                </div>
+              </div>
+              
+              <div class="flex items-start">
+                <div class="bg-primary bg-opacity-10 w-10 h-10 rounded-full flex items-center justify-center mr-4 mt-1">
+                  <i class="fas fa-globe text-primary"></i>
+                </div>
+                <div>
+                  <h4 class="font-bold text-gray-800" data-lang="ar">الموقع الإلكتروني</h4>
+                  <h4 class="font-bold text-gray-800" data-lang="en">Website</h4>
+                  <p class="text-gray-600">sci.helwan.edu.eg</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="mt-8">
+              <h4 class="font-bold text-gray-800 mb-4" data-lang="ar">تابعنا على</h4>
+              <h4 class="font-bold text-gray-800 mb-4" data-lang="en">Follow Us</h4>
+              <div class="flex space-x-4 space-x-reverse">
+                <a href="https://www.facebook.com/profile.php?id=61576049326376" class="bg-gray-100 w-10 h-10 rounded-full flex items-center justify-center text-primary hover:bg-primary hover:text-white transition">
+                  <i class="fab fa-facebook-f"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div data-aos="fade-left">
+          <div class="bg-white p-8 rounded-xl shadow-md h-full">
+            <h3 class="text-xl font-bold text-primary mb-6" data-lang="ar">للتواصل مع مكتب دعم الطلاب الوافدين</h3>
+            <h3 class="text-xl font-bold text-primary mb-6" data-lang="en">Contact International Student Support Office</h3>
+            
+            <div class="space-y-4">
+              <div class="bg-blue-50 p-4 rounded-lg">
+                <h4 class="font-bold text-primary mb-2" data-lang="ar">مدير المكتب</h4>
+                <h4 class="font-bold text-primary mb-2" data-lang="en">Office Director</h4>
+                <p class="text-gray-700" data-lang="ar">د/ سلمى شطا</p>
+                <p class="text-gray-700" data-lang="en">Dr. Salma Shata</p>
+              </div>
+              
+              <div class="bg-blue-50 p-4 rounded-lg">
+                <h4 class="font-bold text-primary mb-2" data-lang="ar">الموقع</h4>
+                <h4 class="font-bold text-primary mb-2" data-lang="en">Location</h4>
+                <p class="text-gray-700" data-lang="ar">مكتب دعم الطلاب الوافدين - كلية العلوم</p>
+                <p class="text-gray-700" data-lang="en">International Student Support Office - Faculty of Science</p>
+              </div>
+              
+              <div class="bg-yellow-50 p-4 rounded-lg border border-yellow-200">
+                <h4 class="font-bold text-primary mb-2" data-lang="ar">مهمة المكتب</h4>
+                <h4 class="font-bold text-primary mb-2" data-lang="en">Office Responsibilities</h4>
+                <p class="text-gray-700 text-sm" data-lang="ar">مساعدة الطلاب الوافدين في عملية التسجيل - تنظيم ورش عمل تعريفية - توفير الدعم الأكاديمي - التنسيق مع الإدارات الأخرى</p>
+                <p class="text-gray-700 text-sm" data-lang="en">Assisting international students with registration process - Organizing orientation workshops - Providing academic support - Coordinating with other departments</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-primary text-white py-12">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div>
+          <h3 class="text-xl font-bold mb-4" data-lang="ar">كلية العلوم</h3>
+          <h3 class="text-xl font-bold mb-4" data-lang="en">Faculty of Science</h3>
+          <p class="text-gray-300" data-lang="ar">مركز التميز في التعليم والبحث العلمي بجامعة حلوان</p>
+          <p class="text-gray-300" data-lang="en">Center of excellence in education and scientific research at Helwan University</p>
+        </div>
+        
+        <div>
+          <h3 class="text-xl font-bold mb-4" data-lang="ar">روابط سريعة</h3>
+          <h3 class="text-xl font-bold mb-4" data-lang="en">Quick Links</h3>
+          <ul class="space-y-2">
+            <li><a href="#about" class="text-gray-300 hover:text-white transition" data-lang="ar">عن الكلية</a></li>
+            <li><a href="#about" class="text-gray-300 hover:text-white transition" data-lang="en">About</a></li>
+            <li><a href="#support-office" class="text-gray-300 hover:text-white transition" data-lang="ar">دعم الوافدين</a></li>
+            <li><a href="#support-office" class="text-gray-300 hover:text-white transition" data-lang="en">Student Support</a></li>
+            <li><a href="#programs" class="text-gray-300 hover:text-white transition" data-lang="ar">البرامج</a></li>
+            <li><a href="#programs" class="text-gray-300 hover:text-white transition" data-lang="en">Programs</a></li>
+            <li><a href="#contact" class="text-gray-300 hover:text-white transition" data-lang="ar">تواصل</a></li>
+            <li><a href="#contact" class="text-gray-300 hover:text-white transition" data-lang="en">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h3 class="text-xl font-bold mb-4" data-lang="ar">تواصل معنا</h3>
+          <h3 class="text-xl font-bold mb-4" data-lang="en">Contact Us</h3>
+          <ul class="space-y-2">
+            <li class="flex items-center">
+              <i class="fas fa-map-marker-alt mr-2 text-yellow-400"></i>
+              <span data-lang="ar">كلية العلوم، جامعة حلوان، القاهرة</span>
+              <span data-lang="en">Faculty of Science, Helwan University, Cairo</span>
+            </li>
+            <li class="flex items-center">
+              <i class="fas fa-phone-alt mr-2 text-yellow-400"></i>
+              <span>٠٢ ٢٨١٦٢٠٠٠</span>
+            </li>
+            <li class="flex items-center">
+              <i class="fas fa-envelope mr-2 text-yellow-400"></i>
+              <span>science@helwan.edu.eg</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-300">
+        <p data-lang="ar">© ٢٠٢٤ كلية العلوم - جامعة حلوان. جميع الحقوق محفوظة.</p>
+        <p data-lang="en">© 2024 Faculty of Science - Helwan University. All rights reserved.</p>
+        <p class="mt-2 text-sm" data-lang="ar">إعداد: مكتب دعم الطلاب الوافدين - إشراف: د/ سلمى شطا</p>
+        <p class="mt-2 text-sm" data-lang="en">Prepared by: International Student Support Office - Supervision: Dr. Salma Shata</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>
+    // Initialize AOS
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+
+    // Language Toggle
+    document.getElementById('lang-toggle').addEventListener('click', function() {
+      document.documentElement.classList.toggle('lang-en');
+    });
+
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
